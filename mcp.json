@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "mediqueue-graftcode": {
+      "url": "http://localhost:8090/mcp"
+    }
+  }
+}
